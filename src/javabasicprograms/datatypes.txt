@@ -1,0 +1,13 @@
+casting
+
+int==> double
+
+int==>byte
+
+byte=> short=> int=>long=> float=> double
+
+narrowing
+==> when a variable of larger data types is promoted into smaller
+
+widening
+when we convert smaller datatype in larger datatype

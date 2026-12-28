@@ -1,6 +1,6 @@
 package ControlFlowStatement;
 
-public class Model3 {
+public class Model5 {
     public static void main(String[] args) {
         int num = 7;
         if (num <= 1) {
